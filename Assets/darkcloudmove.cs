@@ -15,7 +15,7 @@ public class darkcloudmove : MonoBehaviour
     public float colorSpeed;
     public float colorThreshold;
     public float endLerpRotation;
-    Material mat;
+    public MeshRenderer meshrenderer;
     public float Zoffset;
 
     public Color color1;
@@ -24,7 +24,7 @@ public class darkcloudmove : MonoBehaviour
     void Start()
     {
 
-        mat = GetComponent<MeshRenderer>().material;
+        //mat = GetComponent<MeshRenderer>().material;
         
     }
 
@@ -41,7 +41,7 @@ public class darkcloudmove : MonoBehaviour
             float t = (bird.transform.localPosition.y - altStart) / (Threshold * speed );
             gameObject.transform.rotation = Quaternion.Euler(transform.eulerAngles = new Vector3(Mathf.Lerp(startLerpRotation, endLerpRotation, t), transform.rotation.y, transform.rotation.z));
             float r = (bird.transform.localPosition.y - altStart) / (colorThreshold * colorSpeed);
-            mat.SetColor("_alpha", Color.Lerp(color1, color2, r));
+            meshrenderer.material.SetColor("_alpha", Color.Lerp(color1, color2, r));
                 //Color.Lerp(Color.white, Color.black, t));
         }
     }

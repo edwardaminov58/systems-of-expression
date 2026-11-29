@@ -151919,6 +151919,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1093917911}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &393789600
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 393789601}
+  - component: {fileID: 393789602}
+  m_Layer: 0
+  m_Name: Pivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &393789601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393789600}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 48293}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1921952779}
+  m_Father: {fileID: 990998777}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &393789602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393789600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d61deb5b19edea41a89d6dde4cdb9cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bird: {fileID: 1877372228}
+  Threshold: 1500
+  startLerpRotation: 7.2
+  speed: 1
+  altStart: 1000
+  colorSpeed: 0.5
+  colorThreshold: 1000
+  endLerpRotation: 0
+  meshrenderer: {fileID: 1921952785}
+  Zoffset: 55395
+  color1: {r: 1, g: 1, b: 1, a: 0}
+  color2: {r: 0.3584906, g: 0.3567996, b: 0.3567996, a: 0}
 --- !u!1001 &394445979
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -380750,7 +380807,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1921952779}
+  - {fileID: 393789601}
   - {fileID: 299568374}
   - {fileID: 1280370549}
   - {fileID: 1660004360}
@@ -419502,6 +419559,7 @@ MonoBehaviour:
   colorSpeed: 2
   colorThreshold: 250
   endLerpRotation: 0
+  meshrenderer: {fileID: 1092343816}
   Zoffset: 0
   color1: {r: 1, g: 1, b: 1, a: 0}
   color2: {r: 0, g: 0, b: 0, a: 0}
@@ -735326,7 +735384,6 @@ GameObject:
   - component: {fileID: 1921952784}
   - component: {fileID: 1921952783}
   - component: {fileID: 1921952782}
-  - component: {fileID: 1921952781}
   - component: {fileID: 1921952780}
   m_Layer: 0
   m_Name: highercloudplane
@@ -735343,12 +735400,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1921952778}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 36.000015, y: 5940.7, z: -422.59998}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -55395}
   m_LocalScale: {x: 12116.558, y: 12116.563, z: 12116.563}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 990998777}
+  m_Father: {fileID: 393789601}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1921952780
 MonoBehaviour:
@@ -735362,30 +735419,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b26d6e487e2c83f4f81b5c7e12dd439f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sortingOrder: 100
---- !u!114 &1921952781
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1921952778}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d61deb5b19edea41a89d6dde4cdb9cf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  bird: {fileID: 1877372228}
-  Threshold: 2000
-  startLerpRotation: 7.76
-  speed: 1
-  altStart: 1000
-  colorSpeed: 0.1
-  colorThreshold: 1800
-  endLerpRotation: 7.76
-  Zoffset: 0
-  color1: {r: 1, g: 1, b: 1, a: 0}
-  color2: {r: 0.4716981, g: 0.46057314, b: 0.46057314, a: 0}
+  sortingOrder: 102
 --- !u!114 &1921952782
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -738313,6 +738347,7 @@ MonoBehaviour:
   colorSpeed: 2
   colorThreshold: 250
   endLerpRotation: 1
+  meshrenderer: {fileID: 0}
   Zoffset: 0
   color1: {r: 1, g: 1, b: 1, a: 0}
   color2: {r: 0, g: 0, b: 0, a: 0}
