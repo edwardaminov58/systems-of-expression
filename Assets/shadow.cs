@@ -42,13 +42,13 @@ public class shadow : MonoBehaviour
         n = (player.transform.position.y - plane.position.y)* shadowPush;
         transform.position = new Vector3(player.transform.position.x, plane.position.y + heightOffset + heightOffset2, player.transform.position.z + n);
         
-        //this is for the cloud shadows
-        float t = (player.transform.position.y - plane.position.y)/ maxScaleHeight;
-        transform.localScale = Vector3.Lerp(startScale, endScale, t);
-        Debug.Log("shadowsize = " + t);
 
-        if (cloud)
-        {
+
+        if (cloud == true)
+        {        //this is for the cloud shadows
+            float t = (player.transform.position.y - plane.position.y) / maxScaleHeight;
+            transform.localScale = Vector3.Lerp(startScale, endScale, t);
+            Debug.Log("shadowsize = " + t);
             if (player.transform.position.y > plane.position.y + shadowShakeHeight)
             {
                 //shadowShakeSpeed =Mathf.Lerp(shadowShakeSpeedMin, shadowShakeSpeedMax, t);
