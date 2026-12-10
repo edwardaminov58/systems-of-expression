@@ -13,6 +13,7 @@ public class cloudMat : MonoBehaviour
     void Start()
     {
         mat = GetComponent<MeshRenderer>().material;
+        
     }
 
     // Update is called once per frame
